@@ -1,0 +1,42 @@
+{
+  app: {
+    // 开源版不含签名配置：请使用 DevEco Studio 自动签名，
+    // 或 `devecocli signature generate --product default` 自行生成调试签名后再构建安装。
+    products: [
+      {
+        name: 'default',
+        targetSdkVersion: '6.0.2(22)',
+        compatibleSdkVersion: '6.0.2(22)',
+        runtimeOS: 'HarmonyOS',
+        buildOption: {
+          strictMode: {
+            caseSensitiveCheck: true,
+            useNormalizedOHMUrl: true,
+          },
+        },
+      },
+    ],
+    buildModeSet: [
+      {
+        name: 'debug',
+      },
+      {
+        name: 'release',
+      },
+    ],
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default',
+          ],
+        },
+      ],
+    },
+  ],
+}

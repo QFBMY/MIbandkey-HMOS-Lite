@@ -1,0 +1,44 @@
+{
+  "float": [
+    {
+      "name": "font_display_size",
+      "value": "30fp"
+    },
+    {
+      "name": "font_title_size",
+      "value": "22fp"
+    },
+    {
+      "name": "font_card_title_size",
+      "value": "17fp"
+    },
+    {
+      "name": "font_body_size",
+      "value": "15fp"
+    },
+    {
+      "name": "font_body_sm_size",
+      "value": "13fp"
+    },
+    {
+      "name": "font_caption_size",
+      "value": "12fp"
+    },
+    {
+      "name": "font_button_size",
+      "value": "16fp"
+    },
+    {
+      "name": "font_tab_label_size",
+      "value": "11fp"
+    },
+    {
+      "name": "font_hero_title_size",
+      "value": "20fp"
+    },
+    {
+      "name": "font_hero_status_size",
+      "value": "13fp"
+    }
+  ]
+}

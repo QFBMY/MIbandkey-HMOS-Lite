@@ -1,0 +1,14 @@
+{
+  "routerMap": [
+    {
+      "name": "helpPage",
+      "pageSourceFile": "src/main/ets/pages/HelpPage.ets",
+      "buildFunction": "helpPageBuilder"
+    },
+    {
+      "name": "aboutPage",
+      "pageSourceFile": "src/main/ets/pages/settings/AboutPage.ets",
+      "buildFunction": "aboutPageBuilder"
+    }
+  ]
+}

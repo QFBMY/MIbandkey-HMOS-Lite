@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "小米手环/手表 AuthKey 日志提取工具（开源版）"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "小米手环/手表 AuthKey 日志提取工具（开源版）"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MiBandkey-Lite"
+    }
+  ]
+}
